@@ -77,7 +77,7 @@ the last line from **is not valid** to **is valid** like this
 test
     input
         "1a"
-    is not valid
+    is valid
 ```
 
 Run **spot test** again and you will get this message
