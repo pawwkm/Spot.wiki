@@ -69,7 +69,7 @@ test
     is not valid
 ```
 
-Place the two files in the same directory. Now type `spot test` in the command line to see that all the tests passes.
+Place the two files in the same directory. Now type `spot test Test.srtl Identifiers.ebnf` in the command line to see that all the tests passes.
 Notice that Spot doesn't actually say anything if there is nothing wrong, no news is good news, in this case. But change
 the last line from **is not valid** to **is valid** like this
 
@@ -80,7 +80,7 @@ test
     is valid
 ```
 
-Run **spot test** again and you will get this message
+Run the command again and you will get this message
 
 ```
 Tests.srtl at 36:1: The test's validity assumption doesn't match the syntax.
